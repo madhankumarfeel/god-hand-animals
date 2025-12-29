@@ -621,6 +621,33 @@ section {
     border: 1px solid rgba(52, 152, 219, 0.3);
 }
 
+.tag-speed {
+    background: rgba(243, 156, 18, 0.2);
+    color: #f39c12;
+    border: 1px solid rgba(243, 156, 18, 0.3);
+}
+
+.scientific-name {
+    display: block;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--accent);
+    margin-top: 0.5rem;
+    font-family: var(--font-body);
+}
+
+.tag-activity {
+    background: rgba(142, 68, 173, 0.2);
+    color: #9b59b6;
+    border: 1px solid rgba(142, 68, 173, 0.3);
+}
+
+.tag-social {
+    background: rgba(22, 160, 133, 0.2);
+    color: #1abc9c;
+    border: 1px solid rgba(22, 160, 133, 0.3);
+}
+
 /* Chat Widget */
 .chat-toggle {
     position: fixed;

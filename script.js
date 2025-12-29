@@ -11,7 +11,11 @@ const animals = [
         funFact: "A lion's roar can be heard from up to 5 miles away.",
         habitat: "Savannah, Grasslands",
         diet: "Carnivore",
-        status: "Vulnerable"
+        status: "Vulnerable",
+        scientificName: "Panthera leo",
+        speed: "80 km/h",
+        activity: "Diurnal/Crepuscular",
+        social: "Pride"
     },
     {
         id: 2,
@@ -25,7 +29,11 @@ const animals = [
         funFact: "Elephants are the only mammals that can't jump.",
         habitat: "Savannah, Forest",
         diet: "Herbivore",
-        status: "Endangered"
+        status: "Endangered",
+        scientificName: "Loxodonta africana",
+        speed: "40 km/h",
+        activity: "Diurnal",
+        social: "Matriarchal Herd"
     },
     {
         id: 3,
@@ -39,7 +47,11 @@ const animals = [
         funFact: "Golden eagles can reach speeds of up to 200 mph (320 km/h) when diving for prey.",
         habitat: "Mountains, Cliffs",
         diet: "Carnivore",
-        status: "Least Concern"
+        status: "Least Concern",
+        scientificName: "Aquila chrysaetos",
+        speed: "320 km/h (Dive)",
+        activity: "Diurnal",
+        social: "Solitary/Pairs"
     },
     {
         id: 4,
@@ -53,7 +65,11 @@ const animals = [
         funFact: "A panda spends 12-16 hours a day eating bamboo.",
         habitat: "Temperate Forests",
         diet: "Herbivore (Bamboo)",
-        status: "Vulnerable"
+        status: "Vulnerable",
+        scientificName: "Ailuropoda melanoleuca",
+        speed: "32 km/h",
+        activity: "Crepuscular",
+        social: "Solitary"
     },
     {
         id: 5,
@@ -67,7 +83,11 @@ const animals = [
         funFact: "Dolphins sleep with one eye open and one half of their brain awake.",
         habitat: "Oceans",
         diet: "Carnivore (Fish)",
-        status: "Least Concern"
+        status: "Least Concern",
+        scientificName: "Tursiops truncatus",
+        speed: "30 km/h",
+        activity: "Diurnal/Nocturnal",
+        social: "Pod (Fission-Fusion)"
     },
     {
         id: 6,
@@ -81,7 +101,11 @@ const animals = [
         funFact: "Wolves have webbed feet which make them excellent swimmers.",
         habitat: "Forests, Tundra",
         diet: "Carnivore",
-        status: "Least Concern"
+        status: "Least Concern",
+        scientificName: "Canis lupus",
+        speed: "60 km/h",
+        activity: "Crepuscular/Nocturnal",
+        social: "Pack"
     },
     {
         id: 7,
@@ -95,7 +119,11 @@ const animals = [
         funFact: "Snow leopards cannot roar like other big cats; they chuff, hiss, and growl.",
         habitat: "High Mountains",
         diet: "Carnivore",
-        status: "Vulnerable"
+        status: "Vulnerable",
+        scientificName: "Panthera uncia",
+        speed: "64 km/h",
+        activity: "Crepuscular",
+        social: "Solitary"
     },
     {
         id: 8,
@@ -109,7 +137,11 @@ const animals = [
         funFact: "Underneath their white fur, polar bears actually have black skin to soak up the sun's heat.",
         habitat: "Arctic Ice, Tundra",
         diet: "Carnivore (Seals)",
-        status: "Vulnerable"
+        status: "Vulnerable",
+        scientificName: "Ursus maritimus",
+        speed: "40 km/h",
+        activity: "Diurnal",
+        social: "Solitary"
     },
     {
         id: 9,
@@ -123,7 +155,11 @@ const animals = [
         funFact: "Only the males are called 'peacocks'; the females are 'peahens'.",
         habitat: "Forests, Rainforests",
         diet: "Omnivore",
-        status: "Least Concern"
+        status: "Least Concern",
+        scientificName: "Pavo cristatus",
+        speed: "16 km/h",
+        activity: "Diurnal",
+        social: "Party/Harem"
     },
     {
         id: 10,
@@ -137,7 +173,11 @@ const animals = [
         funFact: "Red pandas use their bushy tails as blankets to keep warm in the snow.",
         habitat: "Temperate Forests",
         diet: "Herbivore (Bamboo)",
-        status: "Endangered"
+        status: "Endangered",
+        scientificName: "Ailurus fulgens",
+        speed: "38 km/h",
+        activity: "Crepuscular",
+        social: "Solitary"
     },
     {
         id: 11,
@@ -151,7 +191,11 @@ const animals = [
         funFact: "Komodo dragons have venom glands loaded with toxins to bring down prey.",
         habitat: "Islands, Savannah",
         diet: "Carnivore",
-        status: "Endangered"
+        status: "Endangered",
+        scientificName: "Varanus komodoensis",
+        speed: "20 km/h",
+        activity: "Diurnal",
+        social: "Solitary"
     }
 ];
 
@@ -261,7 +305,7 @@ searchInput.addEventListener('input', (e) => {
 function openModal(animal) {
     document.getElementById('modal-img').src = animal.image;
     document.getElementById('modal-category').innerText = animal.category;
-    document.getElementById('modal-title').innerText = animal.name;
+    document.getElementById('modal-title').innerHTML = `${animal.name} <span class="scientific-name">(${animal.scientificName})</span>`;
     document.getElementById('modal-desc').innerText = animal.description;
     document.getElementById('modal-weight').innerText = animal.weight;
     document.getElementById('modal-height').innerText = animal.height;
@@ -288,6 +332,9 @@ function openModal(animal) {
         <span class="tag tag-habitat"><i class="fa-solid fa-earth-americas"></i> ${animal.habitat}</span>
         <span class="tag tag-diet"><i class="fa-solid fa-utensils"></i> ${animal.diet}</span>
         <span class="tag tag-status"><i class="fa-solid fa-heart"></i> ${animal.status}</span>
+        <span class="tag tag-speed"><i class="fa-solid fa-bolt"></i> ${animal.speed}</span>
+        <span class="tag tag-activity"><i class="fa-solid fa-clock"></i> ${animal.activity}</span>
+        <span class="tag tag-social"><i class="fa-solid fa-users"></i> ${animal.social}</span>
     `;
 
     modal.classList.add('active');
@@ -387,6 +434,10 @@ function generateAIResponse(query) {
     if (lowerQuery.includes('fact') || lowerQuery.includes('know')) intent = 'funFact';
     if (lowerQuery.includes('weight') || lowerQuery.includes('heavy')) intent = 'weight';
     if (lowerQuery.includes('old') || lowerQuery.includes('lifespan') || lowerQuery.includes('live for')) intent = 'lifespan';
+    if (lowerQuery.includes('fast') || lowerQuery.includes('speed')) intent = 'speed';
+    if (lowerQuery.includes('scientific') || lowerQuery.includes('latin') || lowerQuery.includes('name')) intent = 'scientific';
+    if (lowerQuery.includes('sleep') || lowerQuery.includes('awake') || lowerQuery.includes('day') || lowerQuery.includes('night') || lowerQuery.includes('active') || lowerQuery.includes('routine')) intent = 'activity';
+    if (lowerQuery.includes('family') || lowerQuery.includes('pack') || lowerQuery.includes('group') || lowerQuery.includes('alone') || lowerQuery.includes('solitary') || lowerQuery.includes('lifestyle')) intent = 'social';
 
     // 3. Generation
     if (!bestMatch || highestScore < 5) {
@@ -409,6 +460,14 @@ function generateAIResponse(query) {
             return `${prefix}They can weigh up to ${bestMatch.weight}.`;
         case 'lifespan':
             return `${prefix}They typically live for ${bestMatch.lifespan}.`;
+        case 'speed':
+            return `${prefix}They can reach speeds up to ${bestMatch.speed}.`;
+        case 'scientific':
+            return `${prefix}Their scientific name is ${bestMatch.scientificName}.`;
+        case 'activity':
+            return `${prefix}They are primarily ${bestMatch.activity}.`;
+        case 'social':
+            return `${prefix}They live in a ${bestMatch.social} structure.`;
         default:
             return `${prefix}${bestMatch.description}`;
     }
