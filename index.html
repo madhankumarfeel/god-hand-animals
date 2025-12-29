@@ -50,6 +50,12 @@
             <h2 class="section-title">Meet the Inhabitants</h2>
         </div>
 
+        <div class="search-container">
+            <input type="text" id="search-input"
+                placeholder="Search animals, habitats, or diets... (e.g. 'Bamboo', 'Arctic', 'Carnivore')">
+            <i class="fa-solid fa-search"></i>
+        </div>
+
         <div class="filters">
             <button class="filter-btn active" data-filter="all">All</button>
             <button class="filter-btn" data-filter="mammal">Mammals</button>
@@ -110,6 +116,10 @@
                     <span class="modal-category" id="modal-category">Mammal</span>
                     <h2 id="modal-title">Animal Name</h2>
                     <p id="modal-desc">Description goes here...</p>
+                    <div class="fun-fact-container">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <span id="modal-fact">Did you know? ...</span>
+                    </div>
                     <div class="modal-stats">
                         <div class="stat-item">
                             <i class="fa-solid fa-weight-hanging"></i>
@@ -126,6 +136,27 @@
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- AI Chat Widget -->
+    <button id="chat-toggle" class="chat-toggle">
+        <i class="fa-solid fa-robot"></i>
+    </button>
+
+    <div id="chat-widget" class="chat-widget glass-panel">
+        <div class="chat-header">
+            <h3>Wildlife AI</h3>
+            <span id="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message">
+                Hello! I'm your AI Guide. Ask me about any animal's diet, habitat, or a fun fact!
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Ask a question...">
+            <button id="send-chat"><i class="fa-solid fa-paper-plane"></i></button>
         </div>
     </div>
 
