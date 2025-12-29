@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majestic Animals | Explore the Wild</title>
+    <meta name="description"
+        content="Discover the beauty of the wild with our premium collection of majestic animals. High-quality images and video tours.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <nav class="navbar">
+        <a href="#" class="logo">Wild<span class="highlight">Soul</span>.</a>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#videos">Videos</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="btn-primary" id="explore-btn">Start Journey</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Reflecting <br> <span class="text-gradient">Nature's Glory</span></h1>
+            <p class="hero-subtitle">Immerse yourself in the untamed beauty of the animal kingdom. Experience the wild
+                like never before.</p>
+            <div class="hero-actions">
+                <a href="#gallery" class="btn-primary">View Collection <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#videos" class="btn-secondary"><i class="fa-solid fa-play"></i> Watch Tour</a>
+            </div>
+        </div>
+        <div class="hero-bg-overlay"></div>
+    </header>
+
+    <section id="gallery" class="gallery-section">
+        <div class="section-header">
+            <span class="section-tag">The Collection</span>
+            <h2 class="section-title">Meet the Inhabitants</h2>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mammal">Mammals</button>
+            <button class="filter-btn" data-filter="bird">Birds</button>
+            <button class="filter-btn" data-filter="marine">Marine</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Animals injected via JS -->
+        </div>
+    </section>
+
+    <section id="videos" class="video-section">
+        <div class="section-header">
+            <span class="section-tag">Cinematic Experience</span>
+            <h2 class="section-title">Witness the Wild</h2>
+        </div>
+        <div class="video-container glass-panel">
+            <div class="video-wrapper">
+                <iframe width="100%" height="100%" src="https://www.youtube.com/embed/iNJdPyoqt8U"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+            <div class="video-info">
+                <h3>Life in the Savannah</h3>
+                <p>Experience the breathing taking moments of the African Savannah in 4K resolution.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>WildSoul.</h3>
+                <p>Connecting you with the heart of nature.</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 WildSoul Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Animal Detail Modal -->
+    <div id="animal-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <span class="close-modal">&times;</span>
+            <div class="modal-layout">
+                <div class="modal-image-wrapper">
+                    <img src="" alt="" id="modal-img">
+                </div>
+                <div class="modal-details">
+                    <span class="modal-category" id="modal-category">Mammal</span>
+                    <h2 id="modal-title">Animal Name</h2>
+                    <p id="modal-desc">Description goes here...</p>
+                    <div class="modal-stats">
+                        <div class="stat-item">
+                            <i class="fa-solid fa-weight-hanging"></i>
+                            <span id="modal-weight">100kg</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-ruler-vertical"></i>
+                            <span id="modal-height">1.2m</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                            <span id="modal-lifespan">15 yrs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
